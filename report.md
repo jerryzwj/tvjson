@@ -1,84 +1,84 @@
 # API 健康报告（每日自动采集 + 连通检测）
 
-最近更新：2026-12-15 23:54 CST　|　数据来源：[yszzq 采集接口目录](https://www.yszzq.com/ziyuan/api/)
+最近更新：2026-12-16 17:41 CST　|　数据来源：[yszzq 采集接口目录](https://www.yszzq.com/ziyuan/api/)
 
 - 采集到的源：70
-- 输出到 `caiji-tvbox`：43
+- 输出到 `caiji-tvbox`：46
 - 今日连通：48
-- 今日不通（观察中）：1
-- 连续失败已剔除：20
-- 内容重复合并：5
+- 今日不通（观察中）：0
+- 连续失败已剔除：21
+- 内容重复合并：2
 - 成人内容源已跳过：0
 
 | 状态 | 资源名称 | 地址 | API | 延迟 | 搜索功能 | 成功次数 | 失败次数 | 成功率 | 最近7天趋势 |
 |---|---|---|---|---|---|---|---|---|---|
-| ✅ | 金鹰资源网苹果CMS采集接口 | [Link](https://www.yszzq.com/ziyuan/api/138.html) | [API](https://jyzyapi.com/provide/vod/) | 76ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 无尽资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/195.html) | [API](https://api.wujinapi.me/api.php/provide/vod/) | 92ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 大众资源采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/247.html) | [API](https://cdn.dzzyapi.com/api.php/provide/vod/) | 131ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 光速资源站采集接口地址 | [Link](https://www.yszzq.com/ziyuan/api/135.html) | [API](https://api.guangsuapi.com/api.php/provide/vod/) | 145ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 最大资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/236.html) | [API](https://api.zuidapi.com/api.php/provide/vod/) | 145ms | ✅ | 20 | 1 | 95.2% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 速播资源采集规则地址 | [Link](https://www.yszzq.com/ziyuan/api/156.html) | [API](https://subocj.com/api.php/provide/vod/) | 148ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 虎牙资源采集网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/230.html) | [API](https://www.huyaapi.com/api.php/provide/vod/) | 154ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | ikun资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/188.html) | [API](https://ikunzyapi.com/api.php/provide/vod/) | 191ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 极速资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/183.html) | [API](https://jszyapi.com/api.php/provide/vod/) | 199ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | U酷资源网采集地址 | [Link](https://www.yszzq.com/ziyuan/api/127.html) | [API](https://api.ukuapi88.com/api.php/provide/vod/) | 204ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 新芒果资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/251.html) | [API](https://caiji.mgzyapi.com/api.php/provide/vod/) | 207ms | ✅ | 19 | 1 | 95.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 玉兔资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/169.html) | [API](https://apiyutu.com/api.php/Seacms/vod/) | 209ms | ✅ | 19 | 1 | 95.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 新浪资源采集网采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/140.html) | [API](https://api.xinlangapi.com/xinlangapi.php/provide/vod/) | 210ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 百度资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/123.html) | [API](https://api.apibdzy.com/api.php/provide/vod/) | 223ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 牛牛资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/237.html) | [API](https://api.niuniuzy.me/api.php/provide/vod/) | 232ms | ❌ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 魔都动漫资源采集网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/181.html) | [API](https://www.mdzyapi.com/api.php/provide/vod/?cms=1) | 261ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 天涯影视资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/221.html) | [API](https://tyyszyapi.com/api.php/provide/vod/) | 265ms | ❌ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 360资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/166.html) | [API](https://360zyzz.com/api.php/seaxml/vod/) | 266ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 无水印资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/243.html) | [API](https://api.wsyzy.net/api.php/provide/vod/) | 284ms | ❌ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 西瓜资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/244.html) | [API](https://caiji.xgzyapi.com/api.php/seacms/vod/) | 284ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 豪华资源网采集接口地址 | [Link](https://www.yszzq.com/ziyuan/api/180.html) | [API](https://hhzyapi.com/api.php/provide/vod/) | 309ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 厂长资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/252.html) | [API](https://api.changzhang.tv/api.php/feifei/vod/) | 325ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 暴风资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/184.html) | [API](https://bfzyapi.com/api.php/provide/vod/) | 343ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 奶香香资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/185.html) | [API](https://naixxzy.com/api.php/provide/vod/) | 386ms | ❌ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 优质资源库采集接口 | [Link](https://www.yszzq.com/ziyuan/api/149.html) | [API](https://api.yzzy-api.com/inc/ldg_api_all.php) | 459ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 优质资源库采集接口 | [Link](https://www.yszzq.com/ziyuan/api/149.html) | [API](https://api.yzzy-api.com/inc/apijson.php) | 469ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 奥斯卡资源API采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/155.html) | [API](https://aosikazy.com/api.php/provide/vod/) | 478ms | ❌ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 优质资源库采集接口 | [Link](https://www.yszzq.com/ziyuan/api/149.html) | [API](https://api.yzzy-api.com/inc/api_mac10_all.php) | 487ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 非凡资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/186.html) | [API](http://api.ffzyapi.com/api.php/provide/vod/) | 558ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 优质资源库采集接口 | [Link](https://www.yszzq.com/ziyuan/api/149.html) | [API](https://api.yzzy-api.com/inc/api.php) | 580ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 猫眼资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/224.html) | [API](https://api.maoyanapi.top/api.php/provide/vod/) | 710ms | ✅ | 19 | 1 | 95.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 黑料资源网采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/233.html) | [API](https://heiliaozyapi.com/api.php/provide/vod/) | 845ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 量子资源网资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/142.html) | [API](https://cj.lziapi.com/api.php/seacms/vod/) | 887ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 巨量资源网采集接口，苹果/海洋/飞飞/赞片 | [Link](https://www.yszzq.com/ziyuan/api/250.html) | [API](https://api.juliang.live/api/provide/vod/) | 950ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 吉吉资源采集接口，支持苹果/海洋/飞飞/赞片 | [Link](https://www.yszzq.com/ziyuan/api/255.html) | [API](http://caiji.jjzyapi.com/api.php/provide/vod/) | 984ms | ✅ | 18 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 爱奇艺资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/220.html) | [API](https://www.iqiyizyapi.com/api.php/provide/vod/) | 1025ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 大地资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/147.html) | [API](https://dadiapi.com/api.php/provide/vod/) | 1043ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 大地资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/147.html) | [API](https://dadiapi.com/feifei/) | 1055ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 大地资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/147.html) | [API](https://dadiapi.com/sea_api.php) | 1060ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 大地资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/147.html) | [API](https://dadiapi.com/api.php) | 1123ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 星夜资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/254.html) | [API](https://xyezy.com/api.php/provide/vod/) | 1124ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 茅台资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/216.html) | [API](https://caiji.maotaizy.cc/api.php/provide/vod/) | 1203ms | ❌ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ✅ | 云解析资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/238.html) | [API](https://api.yparse.com/api/json) | 1298ms | ❌ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| 🔁 | 如意资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/205.html) | [API](https://cj.rycjapi.com/api.php/provide/vod/) | 1102ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| 🔁 | 电影天堂采集综合资源接口 | [Link](https://www.yszzq.com/ziyuan/api/218.html) | [API](http://caiji.dyttzyapi.com/api.php/provide/vod/) | 178ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| 🔁 | 红牛资源采集地址 | [Link](https://www.yszzq.com/ziyuan/api/119.html) | [API](https://www.hongniuzy2.com/api.php/provide/vod/) | 191ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| 🔁 | OK资源采集网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/235.html) | [API](http://api.okzyw.net/api.php/provide/vod/) | 237ms | ❌ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| 🔁 | 鸭鸭（丫丫）资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/176.html) | [API](https://cj.yayazy.net/api.php/provide/vod/) | 237ms | ❌ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
-| ❌ | 茅台资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/216.html) | [API](https://caiji.maotaizy.cc/api.php/provide/art/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ✅ | 金鹰资源网苹果CMS采集接口 | [Link](https://www.yszzq.com/ziyuan/api/138.html) | [API](https://jyzyapi.com/provide/vod/) | 41ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 最大资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/236.html) | [API](https://api.zuidapi.com/api.php/provide/vod/) | 43ms | ✅ | 21 | 1 | 95.5% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 红牛资源采集地址 | [Link](https://www.yszzq.com/ziyuan/api/119.html) | [API](https://www.hongniuzy2.com/api.php/provide/vod/) | 43ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 光速资源站采集接口地址 | [Link](https://www.yszzq.com/ziyuan/api/135.html) | [API](https://api.guangsuapi.com/api.php/provide/vod/) | 47ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 暴风资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/184.html) | [API](https://bfzyapi.com/api.php/provide/vod/) | 47ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | ikun资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/188.html) | [API](https://ikunzyapi.com/api.php/seaxml/vod/) | 49ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 厂长资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/252.html) | [API](https://api.changzhang.tv/api.php/provide/vod/) | 52ms | ✅ | 22 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 豪华资源网采集接口地址 | [Link](https://www.yszzq.com/ziyuan/api/180.html) | [API](https://hhzyapi.com/api.php/provide/vod/) | 52ms | ✅ | 22 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | U酷资源网采集地址 | [Link](https://www.yszzq.com/ziyuan/api/127.html) | [API](https://api.ukuapi88.com/api.php/provide/vod/) | 53ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 大众资源采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/247.html) | [API](https://cdn.dzzyapi.com/api.php/provide/vod/) | 54ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 虎牙资源采集网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/230.html) | [API](https://www.huyaapi.com/api.php/provide/vod/) | 54ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 速播资源采集规则地址 | [Link](https://www.yszzq.com/ziyuan/api/156.html) | [API](https://subocj.com/api.php/provide/vod/) | 64ms | ✅ | 22 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 极速资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/183.html) | [API](https://jszyapi.com/api.php/provide/vod/) | 66ms | ✅ | 22 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 无尽资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/195.html) | [API](https://api.wujinapi.me/api.php/provide/vod/) | 81ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 电影天堂采集综合资源接口 | [Link](https://www.yszzq.com/ziyuan/api/218.html) | [API](http://caiji.dyttzyapi.com/api.php/provide/vod/) | 83ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 玉兔资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/169.html) | [API](https://apiyutu.com/api.php/provide/vod/) | 96ms | ✅ | 20 | 1 | 95.2% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 百度资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/123.html) | [API](https://api.apibdzy.com/api.php/provide/vod/) | 119ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 新芒果资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/251.html) | [API](https://caiji.mgzyapi.com/api.php/provide/vod/) | 127ms | ✅ | 20 | 1 | 95.2% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 魔都动漫资源采集网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/181.html) | [API](https://www.mdzyapi.com/api.php/provide/vod/) | 133ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 西瓜资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/244.html) | [API](https://caiji.xgzyapi.com/api.php/seacms/vod/) | 134ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 天涯影视资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/221.html) | [API](https://tyyszyapi.com/api.php/provide/vod/) | 138ms | ❌ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 鸭鸭（丫丫）资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/176.html) | [API](https://cj.yayazy.net/api.php/provide/vod/) | 154ms | ❌ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 无水印资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/243.html) | [API](https://api.wsyzy.net/api.php/provide/vod/) | 161ms | ❌ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 新浪资源采集网采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/140.html) | [API](https://api.xinlangapi.com/xinlangapi.php/provide/vod/) | 202ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 360资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/166.html) | [API](https://360zyzz.com/api.php/seaxml/vod/) | 221ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 优质资源库采集接口 | [Link](https://www.yszzq.com/ziyuan/api/149.html) | [API](https://api.yzzy-api.com/inc/ldg_api_all.php) | 272ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 优质资源库采集接口 | [Link](https://www.yszzq.com/ziyuan/api/149.html) | [API](https://api.yzzy-api.com/inc/api_mac10_all.php) | 296ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 奥斯卡资源API采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/155.html) | [API](https://aosikazy.com/api.php/provide/vod/) | 315ms | ❌ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 奶香香资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/185.html) | [API](https://naixxzy.com/api.php/provide/vod/) | 329ms | ❌ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 非凡资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/186.html) | [API](http://api.ffzyapi.com/api.php/seacms/vod/) | 418ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 优质资源库采集接口 | [Link](https://www.yszzq.com/ziyuan/api/149.html) | [API](https://api.yzzy-api.com/inc/apijson.php) | 473ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 优质资源库采集接口 | [Link](https://www.yszzq.com/ziyuan/api/149.html) | [API](https://api.yzzy-api.com/inc/api.php) | 492ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 猫眼资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/224.html) | [API](https://api.maoyanapi.top/api.php/provide/vod/) | 600ms | ✅ | 20 | 1 | 95.2% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 星夜资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/254.html) | [API](https://xyezy.com/api.php/provide/vod/) | 652ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 量子资源网资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/142.html) | [API](https://cj.lziapi.com/api.php/provide/vod/) | 658ms | ✅ | 22 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 黑料资源网采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/233.html) | [API](https://www.heiliaozyapi.com/api.php/provide/vod/) | 681ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 巨量资源网采集接口，苹果/海洋/飞飞/赞片 | [Link](https://www.yszzq.com/ziyuan/api/250.html) | [API](https://api.juliang.live/api/provide/vod/) | 738ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 爱奇艺资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/220.html) | [API](https://www.iqiyizyapi.com/api.php/provide/vod/) | 809ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 大地资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/147.html) | [API](https://dadiapi.com/sea_api.php) | 834ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 大地资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/147.html) | [API](https://dadiapi.com/api.php/provide/vod/) | 840ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 大地资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/147.html) | [API](https://dadiapi.com/api.php) | 842ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 大地资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/147.html) | [API](https://dadiapi.com/feifei/) | 851ms | ✅ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 如意资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/205.html) | [API](https://cj.rycjapi.com/api.php/provide/vod/) | 886ms | ✅ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 吉吉资源采集接口，支持苹果/海洋/飞飞/赞片 | [Link](https://www.yszzq.com/ziyuan/api/255.html) | [API](http://caiji.jjzyapi.com/api.php/provide/vod/) | 904ms | ✅ | 19 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 茅台资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/216.html) | [API](https://caiji.maotaizy.cc/api.php/provide/vod/) | 909ms | ❌ | 21 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ✅ | 云解析资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/238.html) | [API](https://api.yparse.com/api/json) | 1039ms | ❌ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| 🔁 | OK资源采集网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/235.html) | [API](http://api.okzyw.net/api.php/provide/vod/) | 141ms | ❌ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| 🔁 | 牛牛资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/237.html) | [API](https://api.niuniuzy.me/api.php/provide/vod/) | 161ms | ❌ | 20 | 0 | 100.0% | ✅ ✅ ✅ ✅ ✅ ✅ ✅ |
+| ❌ | 茅台资源站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/216.html) | [API](https://caiji.maotaizy.cc/api.php/provide/art/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
 | ⚠️ | 看看资源影视采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/253.html) | [API](https://f-1.cc/api.php/provide/vod/) | 387ms | ❌ | 5 | 1 | 83.3% | · · · · · · · |
-| ❌ | 黑料资源网采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/233.html) | [API](https://heiliaozyapi.com/api.php/provide/art/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 豆瓣资源采集站采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/207.html) | [API](https://caiji.dbzy5.com/api.php/provide/vod/at/josn/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 豆瓣资源采集站采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/207.html) | [API](https://caiji.dbzy5.com/api.php/provide/art/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 奥斯卡资源API采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/155.html) | [API](https://asoikazy.com/api.php/provide/vod/at/xml) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 玉兔资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/169.html) | [API](https://ff.apiyutu.com/inc/feifei34/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 优质资源库采集接口 | [Link](https://www.yszzq.com/ziyuan/api/149.html) | [API](https://api.yzzy-api.com/inc/feifei3_all/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | U酷资源网采集地址 | [Link](https://www.yszzq.com/ziyuan/api/127.html) | [API](https://api.ukuapi88.com/api.php/provide/art/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 量子资源网资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/142.html) | [API](https://cj.lziapi.com/api.php/provide/art/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 量子资源网资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/142.html) | [API](https://cj.lziapi.com/api.php/provide/actor/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 暴风资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/184.html) | [API](https://news.bfzyapi.com/api.php/provide/art/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 暴风资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/184.html) | [API](http://news.bfzyapi.com/api.php/provide/actor/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 麒麟资源站全站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/192.html) | [API](http://www.qilinzyz.com/api.php/provide/vod/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 麒麟资源站全站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/192.html) | [API](https://www.qilinzyz.com/api.php/provide/art/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 麒麟资源站全站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/192.html) | [API](http://www.qilinzyz.com/api.php/provide/actor/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 1717云资源网采集api | [Link](https://www.yszzq.com/ziyuan/api/112.html) | [API](http://zy.itono.cn/inc/api.php) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 全站资源网采集接口分享 | [Link](https://www.yszzq.com/ziyuan/api/162.html) | [API](https://caiji.yueai55.cc:2277/yuelove.php/provide/vod/) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 久久热资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/165.html) | [API](https://99reapi.com/api.php/provide/vod/at/xml) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | 极品资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/202.html) | [API](https://jipinzyapi.com/api.php/provide/vod/at/xml) | - | - | 0 | 19 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ❌ | OKZhibo直播API接口，足球 + 篮球，FLV · M3U8接口分享 | [Link](https://www.yszzq.com/ziyuan/api/256.html) | [API](https://api.okzhibo.live/live/api/live/) | - | - | 0 | 13 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
-| ⚠️ | 维密资源站采集接口，支持苹果海洋飞飞主流程序 | [Link](https://www.yszzq.com/ziyuan/api/257.html) | [API](https://api.weimi11.xyz/api.php/provide/vod/) | 693ms | ✅ | 4 | 2 | 66.7% | · ✅ ✅ ✅ ✅ ❌ ❌ |
+| ❌ | 黑料资源网采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/233.html) | [API](https://heiliaozyapi.com/api.php/provide/art/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 豆瓣资源采集站采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/207.html) | [API](https://caiji.dbzy5.com/api.php/provide/vod/at/josn/) | - | - | 0 | 21 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 豆瓣资源采集站采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/207.html) | [API](https://caiji.dbzy5.com/api.php/provide/art/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 奥斯卡资源API采集接口大全 | [Link](https://www.yszzq.com/ziyuan/api/155.html) | [API](https://asoikazy.com/api.php/provide/vod/at/xml) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 玉兔资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/169.html) | [API](https://ff.apiyutu.com/inc/feifei34/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 优质资源库采集接口 | [Link](https://www.yszzq.com/ziyuan/api/149.html) | [API](https://api.yzzy-api.com/inc/feifei3_all/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | U酷资源网采集地址 | [Link](https://www.yszzq.com/ziyuan/api/127.html) | [API](https://api.ukuapi88.com/api.php/provide/art/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 量子资源网资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/142.html) | [API](https://cj.lziapi.com/api.php/provide/art/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 量子资源网资源采集接口 | [Link](https://www.yszzq.com/ziyuan/api/142.html) | [API](https://cj.lziapi.com/api.php/provide/actor/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 暴风资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/184.html) | [API](https://news.bfzyapi.com/api.php/provide/art/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 暴风资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/184.html) | [API](http://news.bfzyapi.com/api.php/provide/actor/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 麒麟资源站全站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/192.html) | [API](http://www.qilinzyz.com/api.php/provide/vod/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 麒麟资源站全站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/192.html) | [API](https://www.qilinzyz.com/api.php/provide/art/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 麒麟资源站全站采集接口 | [Link](https://www.yszzq.com/ziyuan/api/192.html) | [API](http://www.qilinzyz.com/api.php/provide/actor/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 1717云资源网采集api | [Link](https://www.yszzq.com/ziyuan/api/112.html) | [API](http://zy.itono.cn/inc/api.php) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 全站资源网采集接口分享 | [Link](https://www.yszzq.com/ziyuan/api/162.html) | [API](https://caiji.yueai55.cc:2277/yuelove.php/provide/vod/) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 久久热资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/165.html) | [API](https://99reapi.com/api.php/provide/vod/at/xml) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 极品资源网采集接口 | [Link](https://www.yszzq.com/ziyuan/api/202.html) | [API](https://jipinzyapi.com/api.php/provide/vod/at/xml) | - | - | 0 | 20 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | OKZhibo直播API接口，足球 + 篮球，FLV · M3U8接口分享 | [Link](https://www.yszzq.com/ziyuan/api/256.html) | [API](https://api.okzhibo.live/live/api/live/) | - | - | 0 | 14 | 0.0% | ❌ ❌ ❌ ❌ ❌ ❌ ❌ |
+| ❌ | 维密资源站采集接口，支持苹果海洋飞飞主流程序 | [Link](https://www.yszzq.com/ziyuan/api/257.html) | [API](https://api.weimi11.xyz/api.php/provide/vod/) | 693ms | ✅ | 4 | 3 | 57.1% | ✅ ✅ ✅ ✅ ❌ ❌ ❌ |
