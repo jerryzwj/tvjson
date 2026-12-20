@@ -15,11 +15,11 @@ https://raw.githubusercontent.com/jerryzwj/tvjson/main/caiji-tvbox
 <!-- STATUS:START -->
 
 - 采集到的源：70
-- 输出到 `caiji-tvbox`：37
-- 今日连通：46
-- 今日不通（观察中）：2
+- 输出到 `caiji-tvbox`：42
+- 今日连通：47
+- 今日不通（观察中）：1
 - 连续失败已剔除：21
-- 内容重复合并：9
+- 内容重复合并：5
 - 成人内容源已跳过：0
 
 <!-- STATUS:END -->
